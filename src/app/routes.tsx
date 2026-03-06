@@ -6,6 +6,10 @@ import { Templates } from "./pages/Templates";
 import { ContentLibrary } from "./pages/ContentLibrary";
 import { Calendar } from "./pages/Calendar";
 import { PublishRuns } from "./pages/PublishRuns";
+import { PublishedContents } from "./pages/PublishedContents";
+import { PublishedContentDetail } from "./pages/PublishedContentDetail";
+import { PublishedContentReplies } from "./pages/PublishedContentReplies";
+import { PlatformDetail } from "./pages/PlatformDetail";
 import { Approvals } from "./pages/Approvals";
 import { Campaigns } from "./pages/Campaigns";
 import { Inbox } from "./pages/Inbox";
@@ -28,6 +32,10 @@ export const router = createBrowserRouter([
       { path: "content-library", Component: ContentLibrary },
       { path: "calendar", Component: Calendar },
       { path: "publish-runs", Component: PublishRuns },
+      { path: "published-contents", Component: PublishedContents },
+      { path: "published-contents/:id", Component: PublishedContentDetail },
+      { path: "published-contents/:id/platform/:platform", Component: PlatformDetail },
+      { path: "published-contents/:id/replies", Component: PublishedContentReplies },
       { path: "approvals", Component: Approvals },
       { path: "campaigns", Component: Campaigns },
       { path: "inbox", Component: Inbox },
